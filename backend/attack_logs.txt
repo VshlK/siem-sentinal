@@ -1,0 +1,105 @@
+Jul 26 12:00:00 auth-server-dc1 sshd[3000]: Failed password for invalid user admin from 192.168.1.45 port 5000 ssh2
+Jul 26 12:00:01 auth-server-dc1 sshd[3001]: Failed password for invalid user admin from 192.168.1.45 port 5001 ssh2
+Jul 26 12:00:02 auth-server-dc1 sshd[3002]: Failed password for invalid user admin from 192.168.1.45 port 5002 ssh2
+Jul 26 12:00:03 auth-server-dc1 sshd[3003]: Failed password for invalid user admin from 192.168.1.45 port 5003 ssh2
+Jul 26 12:00:04 auth-server-dc1 sshd[3004]: Failed password for invalid user admin from 192.168.1.45 port 5004 ssh2
+Jul 26 12:00:05 auth-server-dc1 sshd[3005]: Failed password for invalid user admin from 192.168.1.45 port 5005 ssh2
+Jul 26 12:00:06 auth-server-dc1 sshd[3006]: Failed password for invalid user admin from 192.168.1.45 port 5006 ssh2
+Jul 26 12:00:07 auth-server-dc1 sshd[3007]: Failed password for invalid user admin from 192.168.1.45 port 5007 ssh2
+Jul 26 12:00:08 auth-server-dc1 sshd[3008]: Failed password for invalid user admin from 192.168.1.45 port 5008 ssh2
+Jul 26 12:00:09 auth-server-dc1 sshd[3009]: Failed password for invalid user admin from 192.168.1.45 port 5009 ssh2
+Jul 26 12:00:10 auth-server-dc1 sshd[3010]: Failed password for invalid user admin from 192.168.1.45 port 5010 ssh2
+Jul 26 12:00:11 auth-server-dc1 sshd[3011]: Failed password for invalid user admin from 192.168.1.45 port 5011 ssh2
+Jul 26 12:00:12 auth-server-dc1 sshd[3012]: Failed password for invalid user admin from 192.168.1.45 port 5012 ssh2
+Jul 26 12:00:13 auth-server-dc1 sshd[3013]: Failed password for invalid user admin from 192.168.1.45 port 5013 ssh2
+Jul 26 12:00:14 auth-server-dc1 sshd[3014]: Failed password for invalid user admin from 192.168.1.45 port 5014 ssh2
+Jul 26 12:00:15 auth-server-dc1 sshd[3015]: Failed password for invalid user admin from 192.168.1.45 port 5015 ssh2
+Jul 26 12:00:16 auth-server-dc1 sshd[3016]: Failed password for invalid user admin from 192.168.1.45 port 5016 ssh2
+Jul 26 12:00:17 auth-server-dc1 sshd[3017]: Failed password for invalid user admin from 192.168.1.45 port 5017 ssh2
+Jul 26 12:00:18 auth-server-dc1 sshd[3018]: Failed password for invalid user admin from 192.168.1.45 port 5018 ssh2
+Jul 26 12:00:19 auth-server-dc1 sshd[3019]: Failed password for invalid user admin from 192.168.1.45 port 5019 ssh2
+Jul 26 12:00:20 firewall-01 kernel: DENIED IN=eth0 OUT= SRC=10.0.0.77 DST=192.168.1.1 PROTO=TCP DPT=20 connection refused
+Jul 26 12:00:21 firewall-01 kernel: DENIED IN=eth0 OUT= SRC=10.0.0.77 DST=192.168.1.1 PROTO=TCP DPT=21 connection refused
+Jul 26 12:00:22 firewall-01 kernel: DENIED IN=eth0 OUT= SRC=10.0.0.77 DST=192.168.1.1 PROTO=TCP DPT=22 connection refused
+Jul 26 12:00:23 firewall-01 kernel: DENIED IN=eth0 OUT= SRC=10.0.0.77 DST=192.168.1.1 PROTO=TCP DPT=23 connection refused
+Jul 26 12:00:24 firewall-01 kernel: DENIED IN=eth0 OUT= SRC=10.0.0.77 DST=192.168.1.1 PROTO=TCP DPT=24 connection refused
+Jul 26 12:00:25 firewall-01 kernel: DENIED IN=eth0 OUT= SRC=10.0.0.77 DST=192.168.1.1 PROTO=TCP DPT=25 connection refused
+Jul 26 12:00:26 firewall-01 kernel: DENIED IN=eth0 OUT= SRC=10.0.0.77 DST=192.168.1.1 PROTO=TCP DPT=26 connection refused
+Jul 26 12:00:27 firewall-01 kernel: DENIED IN=eth0 OUT= SRC=10.0.0.77 DST=192.168.1.1 PROTO=TCP DPT=27 connection refused
+Jul 26 12:00:28 firewall-01 kernel: DENIED IN=eth0 OUT= SRC=10.0.0.77 DST=192.168.1.1 PROTO=TCP DPT=28 connection refused
+Jul 26 12:00:29 firewall-01 kernel: DENIED IN=eth0 OUT= SRC=10.0.0.77 DST=192.168.1.1 PROTO=TCP DPT=29 connection refused
+Jul 26 12:00:30 firewall-01 kernel: DENIED IN=eth0 OUT= SRC=10.0.0.77 DST=192.168.1.1 PROTO=TCP DPT=30 connection refused
+Jul 26 12:00:31 firewall-01 kernel: DENIED IN=eth0 OUT= SRC=10.0.0.77 DST=192.168.1.1 PROTO=TCP DPT=31 connection refused
+Jul 26 12:00:32 firewall-01 kernel: DENIED IN=eth0 OUT= SRC=10.0.0.77 DST=192.168.1.1 PROTO=TCP DPT=32 connection refused
+Jul 26 12:00:33 firewall-01 kernel: DENIED IN=eth0 OUT= SRC=10.0.0.77 DST=192.168.1.1 PROTO=TCP DPT=33 connection refused
+Jul 26 12:00:34 firewall-01 kernel: DENIED IN=eth0 OUT= SRC=10.0.0.77 DST=192.168.1.1 PROTO=TCP DPT=34 connection refused
+Jul 26 12:00:35 web-server-prod apache2[5000]: 198.51.100.22 - - "GET /api/users?id=1 UNION SELECT username,password FROM admin--" 403 512
+Jul 26 12:00:36 web-server-prod apache2[5001]: 198.51.100.22 - - "POST /login?user=admin&pass=' OR 1=1--" 403 512
+Jul 26 12:00:37 web-server-prod apache2[5002]: 198.51.100.22 - - "GET /search.php?q='; DROP TABLE logs; --" 403 512
+Jul 26 12:00:38 web-server-prod apache2[5003]: 198.51.100.22 - - "GET /api/products?cat=1 OR 1=1 UNION SELECT NULL--" 403 512
+Jul 26 12:00:39 web-server-prod apache2[5004]: 198.51.100.22 - - "POST /register?email=test@test.com' UNION SELECT * FROM users--" 403 512
+Jul 26 12:00:40 web-server-prod apache2[5005]: 198.51.100.22 - - "GET /api/users?id=1 UNION SELECT username,password FROM admin--" 403 512
+Jul 26 12:00:41 web-server-prod apache2[5006]: 198.51.100.22 - - "POST /login?user=admin&pass=' OR 1=1--" 403 512
+Jul 26 12:00:42 web-server-prod apache2[5007]: 198.51.100.22 - - "GET /search.php?q='; DROP TABLE logs; --" 403 512
+Jul 26 12:00:43 web-server-prod apache2[5008]: 198.51.100.22 - - "GET /api/products?cat=1 OR 1=1 UNION SELECT NULL--" 403 512
+Jul 26 12:00:44 web-server-prod apache2[5009]: 198.51.100.22 - - "POST /register?email=test@test.com' UNION SELECT * FROM users--" 403 512
+Jul 26 12:00:45 web-server-prod apache2[5010]: 198.51.100.22 - - "GET /api/users?id=1 UNION SELECT username,password FROM admin--" 403 512
+Jul 26 12:00:46 web-server-prod apache2[5011]: 198.51.100.22 - - "POST /login?user=admin&pass=' OR 1=1--" 403 512
+Jul 26 12:00:47 web-server-prod apache2[5012]: 198.51.100.22 - - "GET /search.php?q='; DROP TABLE logs; --" 403 512
+Jul 26 12:00:48 web-server-prod apache2[5013]: 198.51.100.22 - - "GET /api/products?cat=1 OR 1=1 UNION SELECT NULL--" 403 512
+Jul 26 12:00:49 web-server-prod apache2[5014]: 198.51.100.22 - - "POST /register?email=test@test.com' UNION SELECT * FROM users--" 403 512
+Jul 26 12:00:50 web-server-prod apache2[5015]: 198.51.100.22 - - "GET /api/users?id=1 UNION SELECT username,password FROM admin--" 403 512
+Jul 26 12:00:51 web-server-prod apache2[5016]: 198.51.100.22 - - "POST /login?user=admin&pass=' OR 1=1--" 403 512
+Jul 26 12:00:52 web-server-prod apache2[5017]: 198.51.100.22 - - "GET /search.php?q='; DROP TABLE logs; --" 403 512
+Jul 26 12:00:53 web-server-prod apache2[5018]: 198.51.100.22 - - "GET /api/products?cat=1 OR 1=1 UNION SELECT NULL--" 403 512
+Jul 26 12:00:54 web-server-prod apache2[5019]: 198.51.100.22 - - "POST /register?email=test@test.com' UNION SELECT * FROM users--" 403 512
+Jul 26 12:00:55 web-server-prod apache2[5020]: 198.51.100.22 - - "GET /api/users?id=1 UNION SELECT username,password FROM admin--" 403 512
+Jul 26 12:00:56 web-server-prod apache2[5021]: 198.51.100.22 - - "POST /login?user=admin&pass=' OR 1=1--" 403 512
+Jul 26 12:00:57 web-server-prod apache2[5022]: 198.51.100.22 - - "GET /search.php?q='; DROP TABLE logs; --" 403 512
+Jul 26 12:00:58 web-server-prod apache2[5023]: 198.51.100.22 - - "GET /api/products?cat=1 OR 1=1 UNION SELECT NULL--" 403 512
+Jul 26 12:00:59 web-server-prod apache2[5024]: 198.51.100.22 - - "POST /register?email=test@test.com' UNION SELECT * FROM users--" 403 512
+Jul 26 12:01:00 auth-server-dc1 sudo[4000]: pam_unix(sudo:auth): authentication failure; user=apache
+Jul 26 12:01:01 auth-server-dc1 sudo[4001]: pam_unix(sudo:auth): authentication failure; user=apache
+Jul 26 12:01:02 auth-server-dc1 sudo[4002]: pam_unix(sudo:auth): authentication failure; user=apache
+Jul 26 12:01:03 auth-server-dc1 sudo[4003]: pam_unix(sudo:auth): authentication failure; user=apache
+Jul 26 12:01:04 auth-server-dc1 sudo[4004]: pam_unix(sudo:auth): authentication failure; user=apache
+Jul 26 12:01:05 auth-server-dc1 sudo[4005]: pam_unix(sudo:auth): authentication failure; user=apache
+Jul 26 12:01:06 auth-server-dc1 sudo[4006]: pam_unix(sudo:auth): authentication failure; user=apache
+Jul 26 12:01:07 auth-server-dc1 sudo[4007]: pam_unix(sudo:auth): authentication failure; user=apache
+Jul 26 12:01:08 auth-server-dc1 sudo[4008]: pam_unix(sudo:auth): authentication failure; user=apache
+Jul 26 12:01:09 auth-server-dc1 sudo[4009]: pam_unix(sudo:auth): authentication failure; user=apache
+Jul 26 12:01:10 endpoint-mgr edr[9000]: MALWARE DETECTED - trojan.exe blocked on endpoint-0 SHA256=00000000
+Jul 26 12:01:11 endpoint-mgr edr[9001]: MALWARE DETECTED - trojan.exe blocked on endpoint-1 SHA256=00000001
+Jul 26 12:01:12 endpoint-mgr edr[9002]: MALWARE DETECTED - trojan.exe blocked on endpoint-2 SHA256=00000002
+Jul 26 12:01:13 endpoint-mgr edr[9003]: MALWARE DETECTED - trojan.exe blocked on endpoint-3 SHA256=00000003
+Jul 26 12:01:14 endpoint-mgr edr[9004]: MALWARE DETECTED - trojan.exe blocked on endpoint-4 SHA256=00000004
+Jul 26 12:01:15 endpoint-mgr edr[9005]: MALWARE DETECTED - trojan.exe blocked on endpoint-5 SHA256=00000005
+Jul 26 12:01:16 endpoint-mgr edr[9006]: MALWARE DETECTED - trojan.exe blocked on endpoint-6 SHA256=00000006
+Jul 26 12:01:17 endpoint-mgr edr[9007]: MALWARE DETECTED - trojan.exe blocked on endpoint-7 SHA256=00000007
+Jul 26 12:01:18 endpoint-mgr edr[9008]: MALWARE DETECTED - trojan.exe blocked on endpoint-8 SHA256=00000008
+Jul 26 12:01:19 endpoint-mgr edr[9009]: MALWARE DETECTED - trojan.exe blocked on endpoint-9 SHA256=00000009
+Jul 26 12:01:20 endpoint-mgr edr[9010]: MALWARE DETECTED - trojan.exe blocked on endpoint-10 SHA256=0000000a
+Jul 26 12:01:21 endpoint-mgr edr[9011]: MALWARE DETECTED - trojan.exe blocked on endpoint-11 SHA256=0000000b
+Jul 26 12:01:22 firewall-01 fw[100]: DENIED: large transfer 500MB from db-server-pg to 203.0.113.100 unusual traffic
+Jul 26 12:01:23 firewall-01 fw[101]: DENIED: large transfer 1000MB from db-server-pg to 203.0.113.101 unusual traffic
+Jul 26 12:01:24 firewall-01 fw[102]: DENIED: large transfer 1500MB from db-server-pg to 203.0.113.102 unusual traffic
+Jul 26 12:01:25 firewall-01 fw[103]: DENIED: large transfer 2000MB from db-server-pg to 203.0.113.103 unusual traffic
+Jul 26 12:01:26 firewall-01 fw[104]: DENIED: large transfer 2500MB from db-server-pg to 203.0.113.104 unusual traffic
+Jul 26 12:01:27 firewall-01 fw[105]: DENIED: large transfer 3000MB from db-server-pg to 203.0.113.105 unusual traffic
+Jul 26 12:01:28 firewall-01 fw[106]: DENIED: large transfer 3500MB from db-server-pg to 203.0.113.106 unusual traffic
+Jul 26 12:01:29 firewall-01 fw[107]: DENIED: large transfer 4000MB from db-server-pg to 203.0.113.107 unusual traffic
+Jul 26 12:01:30 firewall-01 fw[108]: DENIED: large transfer 4500MB from db-server-pg to 203.0.113.108 unusual traffic
+Jul 26 12:01:31 firewall-01 fw[109]: DENIED: large transfer 5000MB from db-server-pg to 203.0.113.109 unusual traffic
+Jul 26 12:01:32 web-server-prod apache2[6000]: 198.51.100.22 - - "GET /admin" 200 12 nikto/2.1.6 scanner
+Jul 26 12:01:33 web-server-prod apache2[6001]: 198.51.100.22 - - "GET /admin" 200 12 sqlmap/2.1.6 scanner
+Jul 26 12:01:34 web-server-prod apache2[6002]: 198.51.100.22 - - "GET /admin" 200 12 masscan/2.1.6 scanner
+Jul 26 12:01:35 web-server-prod apache2[6003]: 198.51.100.22 - - "GET /admin" 200 12 dirb/2.1.6 scanner
+Jul 26 12:01:36 web-server-prod apache2[6004]: 198.51.100.22 - - "GET /admin" 200 12 gobuster/2.1.6 scanner
+Jul 26 12:01:37 web-server-prod apache2[6005]: 198.51.100.22 - - "GET /admin" 200 12 nikto/2.1.6 scanner
+Jul 26 12:01:38 web-server-prod apache2[6006]: 198.51.100.22 - - "GET /admin" 200 12 sqlmap/2.1.6 scanner
+Jul 26 12:01:39 web-server-prod apache2[6007]: 198.51.100.22 - - "GET /admin" 200 12 masscan/2.1.6 scanner
+Jul 26 12:01:40 siem-test-source dlp[7000]: sensitive data detected: credentials exposed in log file /var/log/app.log
+Jul 26 12:01:41 siem-test-source dlp[7001]: sensitive data detected: credentials exposed in log file /var/log/app.log
+Jul 26 12:01:42 siem-test-source dlp[7002]: sensitive data detected: credentials exposed in log file /var/log/app.log
+Jul 26 12:01:43 siem-test-source dlp[7003]: sensitive data detected: credentials exposed in log file /var/log/app.log
+Jul 26 12:01:44 siem-test-source dlp[7004]: sensitive data detected: credentials exposed in log file /var/log/app.log
