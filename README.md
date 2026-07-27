@@ -1,4 +1,4 @@
-# 🛡️ SIEM Log Analyzer
+# siem-sentinal — SIEM Log Analyzer
 
 A full-stack **Security Information and Event Management (SIEM)** system built with FastAPI + React. Ingest logs, detect threats in real-time, manage incidents, and visualize security events — all from a clean dashboard.
 
@@ -39,7 +39,7 @@ A full-stack **Security Information and Event Management (SIEM)** system built w
 ## 📁 Project Structure
 
 ```
-siem/
+siem-sentinal/
 ├── backend/
 │   ├── main.py          # FastAPI app — REST + WebSocket endpoints
 │   ├── models.py        # Pydantic data models
@@ -83,8 +83,8 @@ siem/
 ### 1. Clone the repo
 
 ```bash
-git clone https://github.com/Bhuvish04/siem.analyzer.git
-cd siem.analyzer
+git clone https://github.com/VshlK/siem-sentinal.git
+cd siem-sentinal
 ```
 
 ### 2. Backend setup
