@@ -1,12 +1,14 @@
 # siem-sentinal
 
-A full-stack **Security Information and Event Management (SIEM)** system built with FastAPI + React. Ingest logs, detect threats in real-time, manage incidents, and visualize security events — all from a clean dashboard.
+SIEM Log Analyzer — FastAPI + React. Real-time log ingestion, detection, and incident management.
 
-![Python](https://img.shields.io/badge/Python-3.13-blue?logo=python)
-![FastAPI](https://img.shields.io/badge/FastAPI-0.135-009688?logo=fastapi)
-![React](https://img.shields.io/badge/React-18-61DAFB?logo=react)
-![Pydantic](https://img.shields.io/badge/Pydantic-v2-E92063?logo=pydantic)
-![License](https://img.shields.io/badge/License-MIT-green)
+[![Python](https://img.shields.io/badge/Python-3.13-blue?logo=python)](https://www.python.org)
+[![FastAPI](https://img.shields.io/badge/FastAPI-0.111-009688?logo=fastapi)](https://fastapi.tiangolo.com)
+[![React](https://img.shields.io/badge/React-18-61DAFB?logo=react)](https://react.dev)
+[![Pydantic](https://img.shields.io/badge/Pydantic-v2-E92063?logo=pydantic)](https://pydantic-docs.helpmanual.io)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green)](LICENSE)
+
+[Homepage](https://github.com/VshlK/siem-sentinal)
 
 ---
 
