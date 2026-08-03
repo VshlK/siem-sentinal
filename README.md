@@ -1,4 +1,4 @@
-# siem-sentinal — SIEM Log Analyzer
+# siem-sentinal
 
 A full-stack **Security Information and Event Management (SIEM)** system built with FastAPI + React. Ingest logs, detect threats in real-time, manage incidents, and visualize security events — all from a clean dashboard.
 
