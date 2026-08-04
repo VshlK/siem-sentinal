@@ -1,4 +1,4 @@
-// SIEM Log Analyzer - React Frontend
+// siem-sentinal - React Frontend
 // src/App.jsx
 
 import { useState, useEffect, useRef } from 'react'
@@ -80,7 +80,7 @@ export default function App() {
   return (
     <div className="app">
       <div className="topbar">
-        <div className="topbar-logo">SIEM<span className="accent">·</span>Analyzer</div>
+        <div className="topbar-logo">siem<span className="accent">·</span>sentinal</div>
         <span className="pill">v2.1.0</span>
         <div className="topbar-right">
           <div className={`status-indicator ${wsConnected ? 'connected' : 'disconnected'}`}>

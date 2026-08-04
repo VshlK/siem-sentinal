@@ -1,0 +1,417 @@
+INFO:     Will watch for changes in these directories: ['/Users/vishal/Desktop/siem-sentinal/backend']
+INFO:     Uvicorn running on http://127.0.0.1:8000 (Press CTRL+C to quit)
+INFO:     Started reloader process [33537] using WatchFiles
+INFO:     Started server process [33545]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     ('127.0.0.1', 53792) - "WebSocket /ws" [accepted]
+INFO:     connection open
+INFO:     ('127.0.0.1', 53800) - "WebSocket /ws" [accepted]
+INFO:     connection open
+INFO:     ('127.0.0.1', 53801) - "WebSocket /ws" [accepted]
+INFO:     connection open
+INFO:     ('127.0.0.1', 53802) - "WebSocket /ws" [accepted]
+INFO:     connection open
+INFO:     127.0.0.1:53795 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     ('127.0.0.1', 53855) - "WebSocket /ws" [accepted]
+INFO:     connection open
+INFO:     127.0.0.1:53858 - "GET /api/stats HTTP/1.1" 200 OK
+INFO:     connection closed
+INFO:     127.0.0.1:53862 - "GET /api/incidents HTTP/1.1" 200 OK
+INFO:     ('127.0.0.1', 53867) - "WebSocket /ws" [accepted]
+INFO:     127.0.0.1:53863 - "GET /api/rules HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53865 - "GET /api/sources HTTP/1.1" 200 OK
+INFO:     connection open
+INFO:     127.0.0.1:53860 - "GET /api/alerts HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53858 - "GET /api/stats HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53862 - "GET /api/incidents HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53865 - "GET /api/sources HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53863 - "GET /api/rules HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53869 - "GET /api/alerts HTTP/1.1" 200 OK
+INFO:     ('127.0.0.1', 53871) - "WebSocket /ws" [accepted]
+INFO:     connection open
+INFO:     127.0.0.1:53877 - "GET /api/logs HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53878 - "GET /api/logs?limit=1000 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53877 - "GET /api/logs HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53880 - "GET /api/logs?limit=1000 HTTP/1.1" 200 OK
+INFO:     connection closed
+INFO:     connection closed
+INFO:     ('127.0.0.1', 53946) - "WebSocket /ws" [accepted]
+INFO:     connection open
+INFO:     127.0.0.1:53949 - "GET /api/stats HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53953 - "GET /api/incidents HTTP/1.1" 200 OK
+INFO:     ('127.0.0.1', 53958) - "WebSocket /ws" [accepted]
+INFO:     connection closed
+INFO:     connection open
+INFO:     127.0.0.1:53956 - "GET /api/sources HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53955 - "GET /api/rules HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53949 - "GET /api/stats HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53953 - "GET /api/incidents HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53951 - "GET /api/alerts HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53955 - "GET /api/rules HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53956 - "GET /api/sources HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53953 - "GET /api/alerts HTTP/1.1" 200 OK
+INFO:     connection closed
+INFO:     ('127.0.0.1', 53963) - "WebSocket /ws" [accepted]
+INFO:     connection open
+INFO:     127.0.0.1:53953 - "GET /api/stats HTTP/1.1" 200 OK
+INFO:     connection closed
+INFO:     127.0.0.1:53956 - "GET /api/incidents HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53955 - "GET /api/rules HTTP/1.1" 200 OK
+INFO:     ('127.0.0.1', 53965) - "WebSocket /ws" [accepted]
+INFO:     connection open
+INFO:     127.0.0.1:53949 - "GET /api/sources HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53953 - "GET /api/stats HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53956 - "GET /api/rules HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53955 - "GET /api/incidents HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53949 - "GET /api/sources HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53951 - "GET /api/alerts HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53949 - "GET /api/alerts HTTP/1.1" 200 OK
+INFO:     ('127.0.0.1', 53967) - "WebSocket /ws" [accepted]
+INFO:     connection open
+INFO:     127.0.0.1:53971 - "OPTIONS /api/ingest HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53971 - "POST /api/ingest HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53971 - "GET /api/stats HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53976 - "GET /api/incidents HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53978 - "GET /api/rules HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53979 - "GET /api/sources HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53973 - "GET /api/alerts HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53971 - "GET /api/stats HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53976 - "GET /api/incidents HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53978 - "GET /api/rules HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53979 - "GET /api/sources HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53971 - "GET /api/stats HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53976 - "GET /api/incidents HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53979 - "GET /api/sources HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53978 - "GET /api/rules HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53971 - "GET /api/stats HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53981 - "GET /api/alerts HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53976 - "GET /api/incidents HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53978 - "GET /api/rules HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53979 - "GET /api/sources HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53971 - "GET /api/stats HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53976 - "GET /api/incidents HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53979 - "GET /api/sources HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53978 - "GET /api/rules HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53971 - "GET /api/stats HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53976 - "GET /api/incidents HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53979 - "GET /api/sources HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53978 - "GET /api/rules HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53973 - "GET /api/alerts HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53971 - "GET /api/stats HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53976 - "GET /api/incidents HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53978 - "GET /api/rules HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53979 - "GET /api/sources HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53981 - "GET /api/alerts HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53979 - "GET /api/alerts HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53981 - "GET /api/alerts HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53979 - "GET /api/alerts HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53988 - "POST /api/ingest/file HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53988 - "GET /api/stats HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53993 - "GET /api/incidents HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53990 - "GET /api/alerts HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53995 - "GET /api/rules HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53988 - "GET /api/stats HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53996 - "GET /api/sources HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53993 - "GET /api/incidents HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53995 - "GET /api/rules HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53996 - "GET /api/sources HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53988 - "GET /api/stats HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53998 - "GET /api/alerts HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53993 - "GET /api/incidents HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53996 - "GET /api/sources HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53995 - "GET /api/rules HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53988 - "GET /api/stats HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53993 - "GET /api/incidents HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53996 - "GET /api/sources HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53995 - "GET /api/rules HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53988 - "GET /api/stats HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53990 - "GET /api/alerts HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53993 - "GET /api/incidents HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53996 - "GET /api/sources HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53995 - "GET /api/rules HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53988 - "GET /api/stats HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53993 - "GET /api/incidents HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53996 - "GET /api/sources HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53988 - "GET /api/stats HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53995 - "GET /api/rules HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53993 - "GET /api/incidents HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53996 - "GET /api/sources HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53998 - "GET /api/alerts HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53995 - "GET /api/rules HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53996 - "GET /api/alerts HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53998 - "GET /api/alerts HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53996 - "GET /api/alerts HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53996 - "POST /api/ingest HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53996 - "GET /api/stats HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53995 - "GET /api/incidents HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53993 - "GET /api/rules HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53988 - "GET /api/sources HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53998 - "GET /api/alerts HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53996 - "GET /api/stats HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53988 - "GET /api/incidents HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53995 - "GET /api/rules HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53993 - "GET /api/sources HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53996 - "GET /api/stats HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53988 - "GET /api/incidents HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53993 - "GET /api/sources HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53995 - "GET /api/rules HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53990 - "GET /api/alerts HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53996 - "GET /api/stats HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53988 - "GET /api/incidents HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53993 - "GET /api/sources HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53995 - "GET /api/rules HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53996 - "GET /api/stats HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53988 - "GET /api/incidents HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53993 - "GET /api/sources HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53995 - "GET /api/rules HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53996 - "GET /api/stats HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53998 - "GET /api/alerts HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53993 - "GET /api/sources HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53988 - "GET /api/incidents HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53995 - "GET /api/rules HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53996 - "GET /api/stats HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53988 - "GET /api/incidents HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53993 - "GET /api/sources HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53995 - "GET /api/rules HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53990 - "GET /api/alerts HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53993 - "GET /api/alerts HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53990 - "GET /api/alerts HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53993 - "GET /api/alerts HTTP/1.1" 200 OK
+INFO:     connection closed
+INFO:     connection closed
+INFO:     ('127.0.0.1', 54017) - "WebSocket /ws" [accepted]
+INFO:     connection open
+INFO:     connection closed
+INFO:     127.0.0.1:54027 - "GET /api/sources HTTP/1.1" 200 OK
+INFO:     ('127.0.0.1', 54029) - "WebSocket /ws" [accepted]
+INFO:     connection open
+INFO:     127.0.0.1:54020 - "GET /api/stats HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54026 - "GET /api/rules HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54024 - "GET /api/incidents HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54026 - "GET /api/stats HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54020 - "GET /api/rules HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54024 - "GET /api/incidents HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54027 - "GET /api/sources HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54022 - "GET /api/alerts HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54027 - "GET /api/alerts HTTP/1.1" 200 OK
+INFO:     connection closed
+INFO:     ('127.0.0.1', 54033) - "WebSocket /ws" [accepted]
+INFO:     connection closed
+INFO:     127.0.0.1:54024 - "GET /api/incidents HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54026 - "GET /api/sources HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54027 - "GET /api/stats HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54020 - "GET /api/rules HTTP/1.1" 200 OK
+INFO:     ('127.0.0.1', 54035) - "WebSocket /ws" [accepted]
+INFO:     connection open
+INFO:     127.0.0.1:54022 - "GET /api/alerts HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54024 - "GET /api/sources HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54027 - "GET /api/rules HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54026 - "GET /api/incidents HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54020 - "GET /api/stats HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54037 - "GET /api/alerts HTTP/1.1" 200 OK
+INFO:     ('127.0.0.1', 54039) - "WebSocket /ws" [accepted]
+INFO:     connection open
+INFO:     connection closed
+INFO:     connection closed
+INFO:     connection closed
+INFO:     connection closed
+INFO:     connection closed
+INFO:     connection closed
+INFO:     ('127.0.0.1', 54262) - "WebSocket /ws" [accepted]
+INFO:     connection open
+INFO:     127.0.0.1:54266 - "GET /api/stats HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54268 - "GET /api/incidents HTTP/1.1" 200 OK
+INFO:     ('127.0.0.1', 54274) - "WebSocket /ws" [accepted]
+INFO:     connection open
+INFO:     127.0.0.1:54271 - "GET /api/rules HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54272 - "GET /api/sources HTTP/1.1" 200 OK
+INFO:     connection closed
+INFO:     127.0.0.1:54266 - "GET /api/stats HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54268 - "GET /api/incidents HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54271 - "GET /api/rules HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54267 - "GET /api/alerts HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54272 - "GET /api/sources HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54268 - "GET /api/alerts HTTP/1.1" 200 OK
+INFO:     ('127.0.0.1', 54276) - "WebSocket /ws" [accepted]
+INFO:     connection open
+INFO:     ('127.0.0.1', 54278) - "WebSocket /ws" [accepted]
+INFO:     connection open
+INFO:     ('127.0.0.1', 54280) - "WebSocket /ws" [accepted]
+INFO:     connection open
+INFO:     connection closed
+INFO:     connection closed
+INFO:     connection closed
+INFO:     connection closed
+INFO:     ('127.0.0.1', 54291) - "WebSocket /ws" [accepted]
+INFO:     connection open
+INFO:     127.0.0.1:54294 - "GET /api/stats HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54297 - "GET /api/incidents HTTP/1.1" 200 OK
+INFO:     ('127.0.0.1', 54303) - "WebSocket /ws" [accepted]
+INFO:     connection open
+INFO:     127.0.0.1:54300 - "GET /api/rules HTTP/1.1" 200 OK
+INFO:     connection closed
+INFO:     127.0.0.1:54301 - "GET /api/sources HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54297 - "GET /api/incidents HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54294 - "GET /api/stats HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54296 - "GET /api/alerts HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54300 - "GET /api/rules HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54301 - "GET /api/sources HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54297 - "GET /api/alerts HTTP/1.1" 200 OK
+INFO:     ('127.0.0.1', 54305) - "WebSocket /ws" [accepted]
+INFO:     connection open
+INFO:     ('127.0.0.1', 54307) - "WebSocket /ws" [accepted]
+INFO:     connection open
+INFO:     ('127.0.0.1', 54309) - "WebSocket /ws" [accepted]
+INFO:     connection open
+INFO:     connection closed
+INFO:     connection closed
+INFO:     connection closed
+INFO:     connection closed
+INFO:     ('127.0.0.1', 54988) - "WebSocket /ws" [accepted]
+INFO:     connection closed
+INFO:     127.0.0.1:54991 - "GET /api/stats HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54995 - "GET /api/incidents HTTP/1.1" 200 OK
+INFO:     ('127.0.0.1', 55000) - "WebSocket /ws" [accepted]
+INFO:     connection open
+INFO:     127.0.0.1:54997 - "GET /api/rules HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54998 - "GET /api/sources HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54995 - "GET /api/incidents HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54991 - "GET /api/stats HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54997 - "GET /api/rules HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54993 - "GET /api/alerts HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54998 - "GET /api/sources HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54997 - "GET /api/alerts HTTP/1.1" 200 OK
+INFO:     ('127.0.0.1', 55002) - "WebSocket /ws" [accepted]
+INFO:     connection open
+INFO:     ('127.0.0.1', 55004) - "WebSocket /ws" [accepted]
+INFO:     connection open
+INFO:     ('127.0.0.1', 55006) - "WebSocket /ws" [accepted]
+INFO:     connection open
+INFO:     connection closed
+INFO:     connection closed
+INFO:     ('127.0.0.1', 55500) - "WebSocket /ws" [accepted]
+INFO:     connection closed
+INFO:     127.0.0.1:55503 - "GET /api/stats HTTP/1.1" 200 OK
+INFO:     ('127.0.0.1', 55512) - "WebSocket /ws" [accepted]
+INFO:     127.0.0.1:55506 - "GET /api/incidents HTTP/1.1" 200 OK
+INFO:     connection open
+INFO:     127.0.0.1:55509 - "GET /api/rules HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55510 - "GET /api/sources HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55503 - "GET /api/stats HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55506 - "GET /api/incidents HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55509 - "GET /api/rules HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55505 - "GET /api/alerts HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55510 - "GET /api/sources HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55503 - "GET /api/alerts HTTP/1.1" 200 OK
+INFO:     connection closed
+INFO:     ('127.0.0.1', 55516) - "WebSocket /ws" [accepted]
+INFO:     connection closed
+INFO:     127.0.0.1:55503 - "GET /api/stats HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55509 - "GET /api/rules HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55510 - "GET /api/incidents HTTP/1.1" 200 OK
+INFO:     ('127.0.0.1', 55518) - "WebSocket /ws" [accepted]
+INFO:     connection open
+INFO:     127.0.0.1:55506 - "GET /api/sources HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55505 - "GET /api/alerts HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55503 - "GET /api/incidents HTTP/1.1" 200 OK
+INFO:     connection closed
+INFO:     ('127.0.0.1', 55523) - "WebSocket /ws" [accepted]
+INFO:     connection open
+INFO:     127.0.0.1:55524 - "GET /api/stats HTTP/1.1" 200 OK
+INFO:     connection closed
+INFO:     127.0.0.1:55531 - "GET /api/rules HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55529 - "GET /api/incidents HTTP/1.1" 200 OK
+INFO:     ('127.0.0.1', 55534) - "WebSocket /ws" [accepted]
+INFO:     connection open
+INFO:     127.0.0.1:55532 - "GET /api/sources HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55527 - "GET /api/alerts HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55524 - "GET /api/stats HTTP/1.1" 200 OK
+INFO:     ('127.0.0.1', 55540) - "WebSocket /ws" [accepted]
+INFO:     connection closed
+INFO:     connection closed
+INFO:     127.0.0.1:55536 - "GET /api/stats HTTP/1.1" 200 OK
+INFO:     ('127.0.0.1', 55550) - "WebSocket /ws" [accepted]
+INFO:     connection open
+INFO:     127.0.0.1:55545 - "GET /api/incidents HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55536 - "GET /api/stats HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55548 - "GET /api/sources HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55547 - "GET /api/rules HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55543 - "GET /api/alerts HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55545 - "GET /api/incidents HTTP/1.1" 200 OK
+INFO:     connection closed
+INFO:     127.0.0.1:55554 - "GET /api/stats HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55560 - "GET /api/incidents HTTP/1.1" 200 OK
+INFO:     ('127.0.0.1', 55567) - "WebSocket /ws" [accepted]
+INFO:     connection open
+INFO:     connection closed
+INFO:     ('127.0.0.1', 55577) - "WebSocket /ws" [accepted]
+INFO:     connection closed
+INFO:     127.0.0.1:55578 - "GET /api/stats HTTP/1.1" 200 OK
+INFO:     ('127.0.0.1', 55587) - "WebSocket /ws" [accepted]
+INFO:     127.0.0.1:55581 - "GET /api/incidents HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55580 - "GET /api/alerts HTTP/1.1" 200 OK
+INFO:     connection open
+INFO:     127.0.0.1:55585 - "GET /api/sources HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55584 - "GET /api/rules HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55578 - "GET /api/stats HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55581 - "GET /api/incidents HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55585 - "GET /api/sources HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55584 - "GET /api/rules HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55589 - "GET /api/alerts HTTP/1.1" 200 OK
+INFO:     ('127.0.0.1', 55591) - "WebSocket /ws" [accepted]
+INFO:     connection open
+INFO:     connection closed
+INFO:     connection closed
+INFO:     ('127.0.0.1', 55618) - "WebSocket /ws" [accepted]
+INFO:     connection open
+INFO:     connection closed
+INFO:     127.0.0.1:55620 - "GET /api/stats HTTP/1.1" 200 OK
+INFO:     ('127.0.0.1', 55629) - "WebSocket /ws" [accepted]
+INFO:     connection open
+INFO:     127.0.0.1:55626 - "GET /api/rules HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55624 - "GET /api/incidents HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55627 - "GET /api/sources HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55621 - "GET /api/alerts HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55620 - "GET /api/stats HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55624 - "GET /api/incidents HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55626 - "GET /api/rules HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55627 - "GET /api/sources HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55631 - "GET /api/alerts HTTP/1.1" 200 OK
+INFO:     connection closed
+INFO:     ('127.0.0.1', 55635) - "WebSocket /ws" [accepted]
+INFO:     connection closed
+INFO:     127.0.0.1:55631 - "GET /api/stats HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55627 - "GET /api/incidents HTTP/1.1" 200 OK
+INFO:     ('127.0.0.1', 55637) - "WebSocket /ws" [accepted]
+INFO:     connection open
+INFO:     127.0.0.1:55626 - "GET /api/rules HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55624 - "GET /api/sources HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55631 - "GET /api/stats HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55627 - "GET /api/incidents HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55626 - "GET /api/sources HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55621 - "GET /api/alerts HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55624 - "GET /api/rules HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55626 - "GET /api/alerts HTTP/1.1" 200 OK
+INFO:     ('127.0.0.1', 55640) - "WebSocket /ws" [accepted]
+INFO:     connection open
+INFO:     connection closed
+INFO:     ('127.0.0.1', 55660) - "WebSocket /ws" [accepted]
+INFO:     connection open
+INFO:     127.0.0.1:55661 - "GET /api/stats HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55667 - "GET /api/rules HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55664 - "GET /api/incidents HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55668 - "GET /api/sources HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55663 - "GET /api/alerts HTTP/1.1" 200 OK
+INFO:     ('127.0.0.1', 55671) - "WebSocket /ws" [accepted]
+INFO:     connection open
+INFO:     connection closed
+INFO:     ('127.0.0.1', 55675) - "WebSocket /ws" [accepted]
+INFO:     connection open
+INFO:     127.0.0.1:55678 - "GET /api/stats HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55682 - "GET /api/incidents HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55684 - "GET /api/rules HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55685 - "GET /api/sources HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55680 - "GET /api/alerts HTTP/1.1" 200 OK
+INFO:     ('127.0.0.1', 55688) - "WebSocket /ws" [accepted]
+INFO:     connection open
