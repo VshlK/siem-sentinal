@@ -2,6 +2,7 @@
 import { useStore } from '../store'
 import MetricCard from '../components/MetricCard'
 import Badge from '../components/Badge'
+import AttackTimeline from '../components/AttackTimeline'
 import { useEffect, useState } from 'react'
 
 export default function Dashboard({ navigate }) {
@@ -232,6 +233,9 @@ export default function Dashboard({ navigate }) {
           }
         </div>
       </div>
+
+      {/* NEW: Real-Time Attack Timeline */}
+      <AttackTimeline recentAlerts={alerts} />
     </div>
   )
 }
