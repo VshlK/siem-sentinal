@@ -9,6 +9,7 @@ import LogExplorer from './pages/LogExplorer'
 import IngestLogs from './pages/IngestLogs'
 import Rules from './pages/Rules'
 import Sources from './pages/Sources'
+import Reports from './pages/Reports'
 import Notification from './components/Notification'
 import { useStore } from './store'
 import './App.css'
@@ -27,7 +28,7 @@ const NAV = [
   { id: 'sources', label: 'Log Sources', icon: '◎' },
 ]
 
-const PAGES = { dashboard: Dashboard, incidents: Incidents, alerts: Alerts, reports: require('./pages/Reports').default, logs: LogExplorer, ingest: IngestLogs, rules: Rules, sources: Sources }
+const PAGES = { dashboard: Dashboard, incidents: Incidents, alerts: Alerts, reports: Reports, logs: LogExplorer, ingest: IngestLogs, rules: Rules, sources: Sources }
 
 export default function App() {
   const [page, setPage] = useState('dashboard')
