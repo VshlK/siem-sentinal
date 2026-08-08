@@ -18,6 +18,7 @@ const NAV = [
   { id: 'dashboard', label: 'Dashboard', icon: '◼' },
   { id: 'incidents', label: 'Incidents', icon: '⚠' },
   { id: 'alerts', label: 'Alerts', icon: '🔔' },
+  { id: 'reports', label: 'Reports', icon: '📝' },
   { section: 'Analysis' },
   { id: 'logs', label: 'Log Explorer', icon: '≡' },
   { id: 'ingest', label: 'Ingest Logs', icon: '↓' },
@@ -26,7 +27,7 @@ const NAV = [
   { id: 'sources', label: 'Log Sources', icon: '◎' },
 ]
 
-const PAGES = { dashboard: Dashboard, incidents: Incidents, alerts: Alerts, logs: LogExplorer, ingest: IngestLogs, rules: Rules, sources: Sources }
+const PAGES = { dashboard: Dashboard, incidents: Incidents, alerts: Alerts, reports: require('./pages/Reports').default, logs: LogExplorer, ingest: IngestLogs, rules: Rules, sources: Sources }
 
 export default function App() {
   const [page, setPage] = useState('dashboard')
