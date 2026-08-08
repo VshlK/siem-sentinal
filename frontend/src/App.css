@@ -768,22 +768,199 @@ label.field-label {
   box-shadow: 0 0 8px rgba(0, 255, 100, 0.1);
 }
 
-/* ── Responsive ───────────────────────────────────────────────── */
+/* ── Incident Management Enhancements ────────────────────────── */
 
-@media (max-width: 900px) {
-  .app { grid-template-columns: 1fr; }
-  .sidebar { display: none; }
-  .metrics-row { grid-template-columns: 1fr 1fr; }
-  .two-col { grid-template-columns: 1fr; }
-  .field-grid { grid-template-columns: 1fr; }
-  
-  .recommendation-card {
-    flex-direction: column;
-    align-items: flex-start;
-  }
-  
-  .rec-content {
-    width: 100%;
-  }
+.incident-metric {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 2px 8px;
+  background: rgba(0, 255, 100, 0.1);
+  border-radius: 4px;
+  font-size: 11px;
+  color: #00ff64;
 }
+
+.mitre-tactic-pill {
+  background: rgba(100, 150, 255, 0.2);
+  border: 1px solid rgba(100, 150, 255, 0.4);
+  color: #6496ff;
+  padding: 4px 8px;
+  border-radius: 4px;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.response-template-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+  margin: 8px 0;
+}
+
+.template-card {
+  background: var(--bg-secondary);
+  border: 0.5px solid var(--border);
+  border-radius: 4px;
+  padding: 10px 12px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.template-card:hover {
+  background: var(--bg-tertiary);
+  border-color: rgba(0, 255, 100, 0.3);
+  box-shadow: 0 2px 8px rgba(0, 255, 100, 0.1);
+}
+
+.template-name {
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--text-primary);
+  margin-bottom: 4px;
+}
+
+.template-steps {
+  font-size: 9px;
+  color: var(--text-tertiary);
+}
+
+.mitre-selector {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 6px;
+  max-height: 200px;
+  overflow-y: auto;
+  margin: 8px 0;
+  padding: 8px;
+  background: var(--bg-secondary);
+  border-radius: 4px;
+}
+
+.mitre-option {
+  padding: 6px 8px;
+  background: var(--bg-tertiary);
+  border: 0.5px solid var(--border);
+  border-radius: 4px;
+  font-size: 10px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  text-align: center;
+}
+
+.mitre-option:hover {
+  border-color: rgba(100, 150, 255, 0.5);
+  background: rgba(100, 150, 255, 0.1);
+}
+
+.mitre-option.selected {
+  background: rgba(100, 150, 255, 0.2);
+  border-color: rgba(100, 150, 255, 0.6);
+}
+
+.comments-section {
+  background: var(--bg-secondary);
+  border-radius: 4px;
+  padding: 10px;
+  margin: 8px 0;
+  max-height: 220px;
+  overflow-y: auto;
+}
+
+.comment-item {
+  margin-bottom: 10px;
+  padding-bottom: 10px;
+  border-bottom: 0.5px solid var(--border);
+}
+
+.comment-item:last-child {
+  border-bottom: none;
+  margin-bottom: 0;
+  padding-bottom: 0;
+}
+
+.comment-meta {
+  font-size: 9px;
+  font-weight: 600;
+  color: var(--text-secondary);
+  margin-bottom: 3px;
+}
+
+.comment-text {
+  font-size: 11px;
+  color: var(--text-primary);
+  line-height: 1.4;
+  word-break: break-word;
+}
+
+.comment-empty {
+  font-size: 11px;
+  color: var(--text-tertiary);
+  text-align: center;
+  padding: 16px 8px;
+}
+
+.timeline-compact {
+  max-height: 220px;
+  overflow-y: auto;
+  margin-bottom: 10px;
+}
+
+.timeline-entry-compact {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 8px;
+  padding-bottom: 8px;
+  border-bottom: 0.5px solid var(--border);
+  font-size: 11px;
+}
+
+.timeline-entry-compact:last-child {
+  border-bottom: none;
+}
+
+.timeline-dot-compact {
+  width: 6px;
+  height: 6px;
+  background: #00ff64;
+  border-radius: 50%;
+  margin-top: 4px;
+  flex-shrink: 0;
+}
+
+.timeline-time-compact {
+  color: var(--text-tertiary);
+  font-size: 9px;
+  min-width: 55px;
+  flex-shrink: 0;
+}
+
+.timeline-text-compact {
+  color: var(--text-primary);
+  flex: 1;
+}
+
+/* ── Data Table Enhancements ──────────────────────────────────── */
+
+.data-table th {
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  padding: 10px 12px;
+  color: var(--text-secondary);
+}
+
+.data-table td {
+  padding: 12px;
+  font-size: 12px;
+  border-bottom: 0.5px solid var(--border);
+}
+
+.data-table tbody tr:hover {
+  background: var(--bg-secondary);
+}
+
+
 
