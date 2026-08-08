@@ -101,38 +101,49 @@ export default function Dashboard({ navigate }) {
         <div className="card-title">Threat Severity Trend (Last 7 Hours)</div>
         {threatTrend.length === 0
           ? <div className="empty-state">Loading trend data...</div>
-          : <div style={{ display: 'flex', alignItems: 'flex-end', gap: '8px', justifyContent: 'space-around', height: '180px', padding: '20px 10px' }}>
-              {threatTrend.map((item, i) => (
-                <div key={i} style={{ flex: 1, display: 'flex', flexDirection: 'column', alignItems: 'center', gap: '6px' }}>
-                  <div style={{ display: 'flex', gap: '2px', height: '120px', alignItems: 'flex-end' }}>
-                    {/* Critical bar */}
-                    <div style={{
-                      width: '6px',
-                      height: `${Math.max(5, item.critical * 8)}px`,
-                      background: '#E24B4A',
-                      borderRadius: '2px',
-                    }} title={`Critical: ${item.critical}`} />
-                    {/* High bar */}
-                    <div style={{
-                      width: '6px',
-                      height: `${Math.max(5, item.high * 6)}px`,
-                      background: '#EF9F27',
-                      borderRadius: '2px',
-                    }} title={`High: ${item.high}`} />
-                    {/* Medium bar */}
-                    <div style={{
-                      width: '6px',
-                      height: `${Math.max(5, item.medium * 4)}px`,
-                      background: '#639922',
-                      borderRadius: '2px',
-                    }} title={`Medium: ${item.medium}`} />
+          : (() => {
+            const maxCount = Math.max(...threatTrend.map(it => it.total), 1)
+            const BAR_MAX = 120 // px
+            return (
+              <div style={{ display: 'flex', alignItems: 'flex-end', gap: '8px', justifyContent: 'space-around', height: '180px', padding: '20px 10px' }}>
+                {threatTrend.map((item, i) => (
+                  <div key={i} style={{ flex: 1, display: 'flex', flexDirection: 'column', alignItems: 'center', gap: '6px' }}>
+                    <div style={{ display: 'flex', gap: '4px', height: `${BAR_MAX}px`, alignItems: 'flex-end', justifyContent: 'center' }}>
+                      {/* Critical bar (scaled) */}
+                      <div style={{
+                        width: '8px',
+                        height: `${Math.max(4, Math.round(item.critical / maxCount * BAR_MAX))}px`,
+                        background: '#E24B4A',
+                        borderRadius: '3px',
+                        margin: '0 2px'
+                      }} title={`Critical: ${item.critical}`} />
+
+                      {/* High bar (scaled) */}
+                      <div style={{
+                        width: '8px',
+                        height: `${Math.max(4, Math.round(item.high / maxCount * BAR_MAX))}px`,
+                        background: '#EF9F27',
+                        borderRadius: '3px',
+                        margin: '0 2px'
+                      }} title={`High: ${item.high}`} />
+
+                      {/* Medium bar (scaled) */}
+                      <div style={{
+                        width: '8px',
+                        height: `${Math.max(4, Math.round(item.medium / maxCount * BAR_MAX))}px`,
+                        background: '#639922',
+                        borderRadius: '3px',
+                        margin: '0 2px'
+                      }} title={`Medium: ${item.medium}`} />
+                    </div>
+                    <span style={{ fontSize: '10px', color: 'var(--text-tertiary)', textAlign: 'center', minWidth: '50px' }}>
+                      {item.timeLabel}
+                    </span>
                   </div>
-                  <span style={{ fontSize: '10px', color: 'var(--text-tertiary)', textAlign: 'center', minWidth: '50px' }}>
-                    {item.timeLabel}
-                  </span>
-                </div>
-              ))}
-            </div>
+                ))}
+              </div>
+            )
+          })()
         }
         <div style={{ display: 'flex', gap: '16px', marginTop: '12px', paddingTop: '12px', borderTop: '1px solid var(--border)' }}>
           <div style={{ fontSize: '11px' }}>
