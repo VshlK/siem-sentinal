@@ -195,7 +195,7 @@ export default function Alerts({ notify, navigate }) {
           {bulkSelected.size > 0 && (
             <div style={{ display: 'flex', gap: '8px', alignItems: 'center' }}>
               <span className="muted">{bulkSelected.size} selected</span>
-              <button className="btn sm" onClick={() => setWorkflowAction('resolve'); setShowWorkflow(true)}>⚙ Workflow</button>
+              <button className="btn sm" onClick={() => { setWorkflowAction('resolve'); setShowWorkflow(true); }}>⚙ Workflow</button>
               <button className="btn sm danger" onClick={handleBulkDelete}>Delete</button>
               <button className="btn sm" onClick={handleBulkEscalate}>Escalate</button>
             </div>
