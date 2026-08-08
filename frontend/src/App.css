@@ -962,5 +962,172 @@ label.field-label {
   background: var(--bg-secondary);
 }
 
+/* ── Rules Engine Enhancements ───────────────────────────────── */
+
+.rule-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  background: var(--bg-primary);
+  border: 0.5px solid var(--border);
+  border-radius: var(--radius);
+  padding: 14px;
+  transition: all 0.2s ease;
+}
+
+.rule-card:hover {
+  border-color: rgba(0, 255, 100, 0.3);
+  box-shadow: 0 2px 8px rgba(0, 255, 100, 0.1);
+}
+
+.rule-toggle {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: var(--bg-secondary);
+  border: 2px solid var(--border-strong);
+  cursor: pointer;
+  flex-shrink: 0;
+  transition: all 0.2s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.rule-toggle:hover {
+  border-color: rgba(0, 255, 100, 0.4);
+}
+
+.rule-toggle.on {
+  background: #00ff64;
+  border-color: #00ff64;
+  box-shadow: 0 0 8px rgba(0, 255, 100, 0.4);
+}
+
+.rule-toggle.on::after {
+  content: '✓';
+  font-size: 12px;
+  font-weight: bold;
+  color: #000;
+}
+
+.rule-body {
+  flex: 1;
+}
+
+.rule-name {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.rule-desc {
+  font-size: 11px;
+  color: var(--text-secondary);
+  margin: 4px 0 8px 0;
+  line-height: 1.4;
+}
+
+.rule-pattern {
+  display: block;
+  background: var(--bg-secondary);
+  padding: 8px 12px;
+  border-radius: 4px;
+  font-family: monospace;
+  font-size: 10px;
+  color: #00ff64;
+  word-break: break-all;
+  line-height: 1.4;
+}
+
+/* ── Metrics Grid ────────────────────────────────────────────– */
+
+.metrics-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 12px;
+  margin: 12px 0;
+}
+
+.metric-card {
+  background: var(--bg-primary);
+  border: 0.5px solid rgba(0, 255, 100, 0.2);
+  border-radius: 6px;
+  padding: 12px;
+  transition: all 0.2s ease;
+}
+
+.metric-card:hover {
+  border-color: rgba(0, 255, 100, 0.5);
+  box-shadow: 0 2px 8px rgba(0, 255, 100, 0.15);
+}
+
+/* ── Test Rule Modal ─────────────────────────────────────────– */
+
+.test-input {
+  width: 100%;
+  min-height: 100px;
+  padding: 10px;
+  font-family: monospace;
+  font-size: 11px;
+  background: var(--bg-secondary);
+  border: 0.5px solid var(--border);
+  border-radius: var(--radius);
+  color: var(--text-primary);
+  resize: vertical;
+}
+
+.test-result {
+  background: var(--bg-secondary);
+  border-radius: 6px;
+  padding: 12px;
+  margin-top: 12px;
+}
+
+.test-result.success {
+  background: rgba(78, 240, 138, 0.1);
+  border: 1px solid rgba(78, 240, 138, 0.3);
+}
+
+.test-result.failure {
+  background: rgba(255, 51, 51, 0.1);
+  border: 1px solid rgba(255, 51, 51, 0.3);
+}
+
+.test-sample {
+  background: var(--bg-primary);
+  padding: 6px 8px;
+  border-radius: 3px;
+  font-family: monospace;
+  font-size: 10px;
+  color: #00ff64;
+  word-break: break-all;
+  line-height: 1.3;
+}
+
+/* ── Responsive ───────────────────────────────────────────────── */
+
+@media (max-width: 900px) {
+  .app { grid-template-columns: 1fr; }
+  .sidebar { display: none; }
+  .metrics-row { grid-template-columns: 1fr 1fr; }
+  .two-col { grid-template-columns: 1fr; }
+  .field-grid { grid-template-columns: 1fr; }
+  
+  .recommendation-card {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  
+  .rec-content {
+    width: 100%;
+  }
+  
+  .metrics-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+
 
 
