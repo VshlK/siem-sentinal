@@ -83,7 +83,7 @@ export default function App() {
     <div className="app">
       <div className="topbar">
         <div className="topbar-logo">siem<span className="accent">·</span>sentinal</div>
-        <span className="pill">v2.1.0</span>
+        <span className="pill">v1.0</span>
         <div className="topbar-right">
           <div className={`status-indicator ${wsConnected ? 'connected' : 'disconnected'}`}>
             <div className="status-dot" />
